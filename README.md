@@ -6,9 +6,9 @@ This repository will contain tools, models, demonstrations and experiments accom
 
 All materials are released under CC0 1.0 Universal.
 
-## The Heart of AI
+## The Heart of an Interaction
 
-Healthcare 2040 is a project of [The Heart of AI](https://avacovenant.org).
+Healthcare 2040 is a project of [The Heart of AI, LLC](https://avacovenant.org).
 
 ### Related projects
 
